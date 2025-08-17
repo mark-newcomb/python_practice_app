@@ -18,6 +18,7 @@ running check
 creating python_practice_app-1.0.dev0
 creating python_practice_app-1.0.dev0/python_practice_app.egg-info
 copying files to python_practice_app-1.0.dev0...
+copying app.py -> python_practice_app-1.0.dev0
 copying setup.py -> python_practice_app-1.0.dev0
 copying python_practice_app.egg-info/PKG-INFO -> python_practice_app-1.0.dev0/python_practice_app.egg-info
 copying python_practice_app.egg-info/SOURCES.txt -> python_practice_app-1.0.dev0/python_practice_app.egg-info
