@@ -7,6 +7,7 @@ running build
 running build_py
 creating build/lib
 copying app.py -> build/lib
+copying w3_tutorial.py -> build/lib
 /Users/marknewcomb/Desktop/dev/python_projects/python_practice_app/.pybuilder/plugins/cpython-3.13.5.final.0/lib/python3.13/site-packages/setuptools/_distutils/cmd.py:90: SetuptoolsDeprecationWarning: setup.py install is deprecated.
 !!
 
@@ -27,6 +28,7 @@ installing to build/bdist.macosx-10.13-universal2/wheel
 running install
 running install_lib
 creating build/bdist.macosx-10.13-universal2/wheel
+copying build/lib/w3_tutorial.py -> build/bdist.macosx-10.13-universal2/wheel/.
 copying build/lib/app.py -> build/bdist.macosx-10.13-universal2/wheel/.
 running install_egg_info
 running egg_info
@@ -41,6 +43,7 @@ running install_scripts
 creating build/bdist.macosx-10.13-universal2/wheel/python_practice_app-1.0.dev0.dist-info/WHEEL
 creating 'dist/python_practice_app-1.0.dev0-py3-none-any.whl' and adding 'build/bdist.macosx-10.13-universal2/wheel' to it
 adding 'app.py'
+adding 'w3_tutorial.py'
 adding 'python_practice_app-1.0.dev0.dist-info/METADATA'
 adding 'python_practice_app-1.0.dev0.dist-info/WHEEL'
 adding 'python_practice_app-1.0.dev0.dist-info/namespace_packages.txt'

@@ -44,7 +44,10 @@ if __name__ == '__main__':
         scripts = [],
         packages = [],
         namespace_packages = [],
-        py_modules = ['app'],
+        py_modules = [
+            'app',
+            'w3_tutorial'
+        ],
         entry_points = {},
         data_files = [],
         package_data = {},
